@@ -119,7 +119,7 @@ Following deployment changes, I verify website functionality by reviewing:
 ---
 
 **Professional Development Note**
-
+Life Maxx 2027 — Preview Development
 This is an independently managed personal learning and development project. AI-assisted tools are used to help generate and revise code, while I manage website configuration, deployment workflows, testing, and troubleshooting.
 
 The project supports my continued professional development in IT support, application troubleshooting, cloud technologies, and technical operations.
